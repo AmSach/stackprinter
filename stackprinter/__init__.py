@@ -35,7 +35,7 @@ def format(thing=None, **kwargs):
         ```
         try:
             something()
-        except:
+        except Exception:
             logger.err(stackprinter.format(**kwargs))
         ```
 
